@@ -131,12 +131,11 @@
       "on-discharging-warning": "notify-send -u normal 'Low Battery'",
       "on-discharging-critical": "notify-send -u critical 'Very Low Battery!'",
     },
-    "format": "{icon}{capacity}% ",
-    "format-icons": ["󰂄", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+    "format": "{icon} {capacity}% ",
+    //"format-icons": ["󰂄", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+    "format-icons": ["", "", "", "", "", ""],
     "tooltip": true,
-    "tooltip-format": "Discharging:\n{time} Remaining.",
-    "tooltip-format-charging": "Charging:\n{time} Until Full.",
-    "tooltip-format-full": "Finished Charging.",
+    "tooltip-format": "Battery {capacity}% • {timeTo} • 󱐋 {power}W",
   },
 
   "clock": {
