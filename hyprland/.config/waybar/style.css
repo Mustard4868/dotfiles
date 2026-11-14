@@ -83,18 +83,6 @@ menuitem:hover {
     background-color: @mauve;
 }
 
-#battery {
-    color: @green;
-}
-
-#battery.warning {
-    color: @peach;
-}
-
-#battery.critical {
-    color: @red;
-}
-
 #battery.critical:not(.charging) {
     animation-name: blink;
     animation-duration: 0.5s;

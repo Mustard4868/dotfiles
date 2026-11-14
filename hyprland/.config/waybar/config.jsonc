@@ -33,8 +33,8 @@
   "group/utilities": {
     "orientation": "horizontal",
     "modules": [
-      "pulseaudio",
       "battery",
+      "pulseaudio",
       "custom/power",
     ]
   },
@@ -45,8 +45,8 @@
     "menu": "on-click",
     "menu-file": "~/.config/waybar/power_menu.xml",
     "menu-actions": {
-      "shutdown": "hyprshutdown && poweroff",
-      "reboot": "hyprshutdown && reboot",
+      "shutdown": "hyprshutdown && systemctl poweroff",
+      "reboot": "hyprshutdown && systemctl reboot",
       "suspend": "hyprlock & sleep 3 && systemctl suspend",
       "logout": "hyprshutdown --vt 2",
       "lock": "hyprlock",
@@ -131,10 +131,8 @@
       "on-discharging-warning": "notify-send -u normal 'Low Battery'",
       "on-discharging-critical": "notify-send -u critical 'Very Low Battery!'",
     },
-    "format": "{icon} {capacity}%",
+    "format": "{icon}{capacity}% ",
     "format-icons": ["󰂄", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
-    "format-charging": "󰂄 {capacity}%",
-    "format-full": "󰂄 {capacity}%",
     "tooltip": true,
     "tooltip-format": "Discharging:\n{time} Remaining.",
     "tooltip-format-charging": "Charging:\n{time} Until Full.",
