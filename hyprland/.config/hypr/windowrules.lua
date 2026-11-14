@@ -36,3 +36,8 @@ hl.layer_rule({
     match = { namespace = "rofi" },
     animation = "slide left",
 })
+
+hl.layer_rule({
+    match = { namespace = "bm-sidebar" },
+    animation = "slide right",
+})
