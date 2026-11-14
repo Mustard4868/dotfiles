@@ -34,6 +34,5 @@ hl.window_rule({ match = { fullscreen = true }, opacity = 1 })
 
 hl.layer_rule({
     match = { namespace = "rofi" },
-    blur = true,
     animation = "slide left",
 })
