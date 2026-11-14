@@ -33,8 +33,9 @@
   "group/utilities": {
     "orientation": "horizontal",
     "modules": [
-      "battery",
+      "bluetooth",
       "pulseaudio",
+      "battery",
       "custom/power",
     ]
   },
@@ -131,7 +132,7 @@
       "on-discharging-warning": "notify-send -u normal 'Low Battery'",
       "on-discharging-critical": "notify-send -u critical 'Very Low Battery!'",
     },
-    "format": "{icon} {capacity}% ",
+    "format": " {icon} {capacity}%",
     //"format-icons": ["󰂄", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
     "format-icons": ["", "", "", "", "", ""],
     "tooltip": true,
@@ -154,7 +155,6 @@
   "pulseaudio": {
     "scroll-step": 5,
     "format": "{icon} ",
-    "format-bluetooth": "{icon} ",
     "format-muted": "",
     "format-icons": {
       "headphones": "",
@@ -169,4 +169,9 @@
     "on-click": "pavucontrol",
   },
 
+  "bluetooth": {
+    "format": " ",
+    "tooltip-format": "Open Bluetooth setting",
+    "on-click": "bm-sidebar"
+  }
 }
