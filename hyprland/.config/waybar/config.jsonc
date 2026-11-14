@@ -154,7 +154,7 @@
 
   "pulseaudio": {
     "scroll-step": 5,
-    "format": "{icon} ",
+    "format": "{icon}",
     "format-muted": "",
     "format-icons": {
       "headphones": "",
